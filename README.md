@@ -1,7 +1,9 @@
 # Asmak9.EssentialToolKit Library
-**Asmak9.EssentialToolKit** is a 30 days free trial library that provides **UtilityKit**, **FileManagerKit** and **DateTimeFormats**  classes. **UtilityKit** class contains many commonly utilize methods, **FileManager** class contains many commonly utilize I/O operation methods and **DateTimeFormats** class provides many pre-defined Date/Time format values for quick/easy development. The **TrialExpirationInfo** class will provide detail information about this library's trial period expiration. You can install this library via Nuget package and enjoy 30 days free trial. You can use this library into your any **.NET 4.8 or above framework supported** projects.
+**Asmak9.EssentialToolKit** is a 30 days free trial library that provides **UtilityKit**, **FileManagerKit** and **DateTimeFormats**  classes. **UtilityKit** class contains many commonly utilize methods, **FileManager** class contains many commonly utilize I/O operation methods and **DateTimeFormats** class provides many pre-defined Date/Time format values for quick/easy development. The **TrialExpirationInfo** class will provide detail information about this library's trial period expiration. You can install this library via Nuget package and enjoy 30 days free trial. You can use this library into your any **.NET Framework 4.8 or above framework supported** projects. A separate library for .NET 11 is now available. The .NET 11 supported library excludes **ConvertToBitmapImage(...)** method(s) in class **UtilityKit**.
 
-### Nuget Installation Version 1.1.4: https://www.nuget.org/packages/Asmak9.EssentialToolKit/
+### (.Net Framework) Nuget Installation Version 1.1.4: [Asmak9.EssentialToolKit](https://www.nuget.org/packages/Asmak9.EssentialToolKit/)
+
+### (.Net 11) Nuget Installation Version 1.1.3: [Asmak9.EssentialToolKit.Core](https://www.nuget.org/packages/Asmak9.EssentialToolKit.Core/)
 
 ### [Buy License Key](https://bit.ly/3mzMQsU) Copyright (c) [Asma's Blog](https://www.asmak9.com/)
 
