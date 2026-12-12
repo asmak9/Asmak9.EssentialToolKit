@@ -13,6 +13,9 @@
 
 using Asmak9.EssentialToolKit;
 
+// For .NET 11 library.
+// using Asmak9.EssentialToolKit.Core;  
+
 // Initialization (For 30 Days free Trial).
 TrialExpirationInfo trialExpireInfo = new TrialExpirationInfo();
 
@@ -40,6 +43,9 @@ string trialExpireTime = trialExpireInfo.TrialExpirationDetail;
 
 using Asmak9.EssentialToolKit;
 
+// For .NET 11 library.
+// using Asmak9.EssentialToolKit.Core; 
+
 // Initialization (For 30 Days free Trial).
 UtilityKit utilityKit = new UtilityKit();
 
@@ -58,6 +64,9 @@ utilityKit.MethodName(...);
 
 using Asmak9.EssentialToolKit;
 
+// For .NET 11 library.
+// using Asmak9.EssentialToolKit.Core; 
+
 // Initialization (For 30 Days free Trial).
 FileManagerKit fileManagerKit = new FileManagerKit();
 
@@ -75,6 +84,9 @@ fileManagerKit.MethodName(...);
 ```C#
 
 using Asmak9.EssentialToolKit;
+
+// For .NET 11 library.
+// using Asmak9.EssentialToolKit.Core; 
 
 // Initialization (For 30 Days free Trial).
 DateTimeFormats datetimeFormats = new DateTimeFormatst();
