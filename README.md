@@ -3,7 +3,7 @@
 
 ### .Net Framework Nuget Installation Version 1.1.4: [Asmak9.EssentialToolKit](https://www.nuget.org/packages/Asmak9.EssentialToolKit/)
 
-### .Net 11 Nuget Installation Version 1.1.3: [Asmak9.EssentialToolKit.Core](https://www.nuget.org/packages/Asmak9.EssentialToolKit.Core/)
+### .Net 11 Nuget Installation Version 1.1.5: [Asmak9.EssentialToolKit.Core](https://www.nuget.org/packages/Asmak9.EssentialToolKit.Core/)
 
 ### [Buy License Key](https://bit.ly/3mzMQsU) Copyright (c) [Asma's Blog](https://www.asmak9.com/)
 
